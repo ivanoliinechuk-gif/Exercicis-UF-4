@@ -49,3 +49,14 @@
 | 4. Entrenamiento mensual de un modelo de IA con datos de los últimos 30 días. | Cloud | Es un proceso diferido y exigente en cómputo y almacenamiento histórico. |
 | 5. Sensor de una fábrica que debe filtrar lecturas normales y solo enviar alarmas. | Edge | Filtra en el borde para ahorrar ancho de banda y evitar envíos innecesarios. |
 | 6. Un dispositivo médico que debe seguir funcionando aunque la red caiga. | Edge | Mantiene la operación local sin depender de conexión continua a la nube. |
+
+## EC4.6 — Cloud vs. edge vs. fog vs. mist
+
+| Actividad | Nivel | Justificación |
+| :--- | :---: | :--- |
+| Control de un brazo robótico en tiempo real (ms). | Edge | Necesita latencia mínima y respuesta inmediata cerca del equipo. |
+| Agregación de datos de 50 sensores de una nave industrial cada segundo. | Fog | Se realiza en la red local / gateway o servidor local antes de subir a la cloud. |
+| Cálculo mensual de KPIs de producción de toda la planta. | Cloud | Análisis consolidado y diferido sobre datos históricos en la nube. |
+| Filtrado de una lectura de temperatura dentro del propio sensor. | Mist | La lógica se ejecuta directamente en el sensor o microcontrolador. |
+| Entrenamiento de un modelo de IA con 1 año de datos. | Cloud | Requiere alta capacidad de cómputo y almacenamiento histórico centralizado. |
+| Pasarela entre [redes/capas] críticas dentro de un clúster de dispositivos IoT. | Fog | Actúa como nodo/pasarela de red local coordinando el tráfico del clúster. |
