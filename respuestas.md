@@ -21,3 +21,11 @@
 | Una consultoría IT aloja una aplicación en AWS para un cliente bancario europeo que obliga a mantener todos los datos en la UE. | Cloud pública (con geolocalización en la UE) |
 | Varios hospitales públicos catalanes comparten una plataforma de gestión de pruebas médicas. | Cloud comunitaria |
 | Una empresa de SaaS distribuye su servicio entre AWS y Azure para evitar depender de un único proveedor. | Multi-cloud |
+
+## EC4.3 — ¿Qué gestiona el cliente?
+
+| Nivel | Qué gestiona el cliente | Qué gestiona el proveedor |
+| :--- | :--- | :--- |
+| IaaS | Sistema operativo, runtime, middleware, datos y aplicaciones. | Servidores, red, disco/almacenamiento y virtualización. |
+| PaaS | Datos y aplicaciones. | Servidores, red, disco, virtualización, SO, runtime, middleware y plataforma. |
+| SaaS | Uso y configuración de la aplicación (y sus datos). | Todo el software y toda la infraestructura. |
