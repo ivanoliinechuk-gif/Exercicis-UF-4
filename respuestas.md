@@ -60,3 +60,11 @@
 | Filtrado de una lectura de temperatura dentro del propio sensor. | Mist | La lógica se ejecuta directamente en el sensor o microcontrolador. |
 | Entrenamiento de un modelo de IA con 1 año de datos. | Cloud | Requiere alta capacidad de cómputo y almacenamiento histórico centralizado. |
 | Pasarela entre [redes/capas] críticas dentro de un clúster de dispositivos IoT. | Fog | Actúa como nodo/pasarela de red local coordinando el tráfico del clúster. |
+
+## EC4.7 — Ventajas de la cloud en sistemas conectados
+
+* **Escalabilidad y elasticidad:** Absorbe picos repentinos de miles de sensores y el crecimiento del sistema sin rediseñar la infraestructura.
+* **Coste adaptado al uso:** Se paga por consumo real (pay-as-you-go), ideal cuando la carga normal es baja y hay picos puntuales.
+* **Disponibilidad global y geolocalización:** Despliegue en regiones europeas con alta disponibilidad (SLA) y menor latencia.
+* **Seguridad gestionada y continuidad:** Incluye actualizaciones, monitorización, backups y recuperación sin gestionar hardware propio.
+* **Integración rápida:** Facilita conectar bases de datos, analítica, alertas y otros servicios gestionados.
