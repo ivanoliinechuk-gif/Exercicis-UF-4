@@ -38,3 +38,14 @@
 | 2. Intercambio de información | CloudFront CDN |
 | 3. Ejecución de aplicaciones | AWS Lambda *(o Azure App Service / Amazon EC2)* |
 | 4. Almacenamiento | Amazon S3 |
+
+## EC4.5 — ¿Edge o cloud?
+
+| Escenario | Decisión | Justificación |
+| :--- | :---: | :--- |
+| 1. Un coche autónomo detecta un peligro inminente y debe frenar. | Edge | Exige reacción inmediata en milisegundos sin depender de la latencia de red. |
+| 2. Una web de comercio electrónico recomienda productos basándose en el historial del cliente. | Cloud | Aprovecha el cómputo centralizado y el análisis sobre datos históricos en la nube. |
+| 3. Gafas AR que quieren reconocer objetos en menos de 50 ms. | Edge | Requiere muy baja latencia (< 50 ms) y procesamiento local rápido. |
+| 4. Entrenamiento mensual de un modelo de IA con datos de los últimos 30 días. | Cloud | Es un proceso diferido y exigente en cómputo y almacenamiento histórico. |
+| 5. Sensor de una fábrica que debe filtrar lecturas normales y solo enviar alarmas. | Edge | Filtra en el borde para ahorrar ancho de banda y evitar envíos innecesarios. |
+| 6. Un dispositivo médico que debe seguir funcionando aunque la red caiga. | Edge | Mantiene la operación local sin depender de conexión continua a la nube. |
