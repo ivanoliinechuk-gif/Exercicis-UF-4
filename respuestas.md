@@ -68,3 +68,18 @@
 * **Disponibilidad global y geolocalización:** Despliegue en regiones europeas con alta disponibilidad (SLA) y menor latencia.
 * **Seguridad gestionada y continuidad:** Incluye actualizaciones, monitorización, backups y recuperación sin gestionar hardware propio.
 * **Integración rápida:** Facilita conectar bases de datos, analítica, alertas y otros servicios gestionados.
+
+## EC4.8 — Arquitectura híbrida para una consultora IT
+
+```mermaid
+flowchart TB
+    S["Sensores / maquinas"] --> E["Edge: control local y baja latencia"]
+    E --> F["Fog: agregacion LAN y bufer"]
+    F --> CP["Cloud privada: datos UE / sensibles"]
+    F --> PU["Cloud publica: analitica, ML y escala"]
+```
+
+- **Dónde va cada componente:** *Edge* en planta/máquina (baja latencia y filtrado); *fog* en LAN de planta (agregación y búfer); *cloud privada* para datos regulados/UE; *cloud pública* para escalabilidad, analítica/ML y clientes sin restricción UE.
+- **Qué datos viajan entre capas:** *Edge* -> *fog*: eventos y alertas filtradas; *fog* -> *cloud* (privada o pública): resúmenes y métricas; *cloud* -> *fog*/*edge*: configuraciones, umbrales y actualizaciones.
+- **Ventajas:** Une baja latencia y resiliencia local con cumplimiento normativo y elasticidad cloud.
+- **Riesgo principal y mitigación:** Envío/almacenamiento de datos fuera del entorno o región permitida (y complejidad híbrida). Se mitiga con etiquetado de políticas, enrutamiento estricto, cifrado y auditoría.
