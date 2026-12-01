@@ -29,3 +29,12 @@
 | IaaS | Sistema operativo, runtime, middleware, datos y aplicaciones. | Servidores, red, disco/almacenamiento y virtualización. |
 | PaaS | Datos y aplicaciones. | Servidores, red, disco, virtualización, SO, runtime, middleware y plataforma. |
 | SaaS | Uso y configuración de la aplicación (y sus datos). | Todo el software y toda la infraestructura. |
+
+## EC4.4 — Funciones principales de la cloud
+
+| Función | Ejemplo |
+| :--- | :--- |
+| 1. Procesamiento de datos | Google Cloud SQL |
+| 2. Intercambio de información | CloudFront CDN |
+| 3. Ejecución de aplicaciones | AWS Lambda *(o Azure App Service / Amazon EC2)* |
+| 4. Almacenamiento | Amazon S3 |
